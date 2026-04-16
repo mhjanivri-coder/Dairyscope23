@@ -1,0 +1,3 @@
+Removed Home Info badge, sidebar numeric badges, and left sidebar live snapshot panel.
+Removed Annual Summary · Financial Year and Annual Conception Summary · Calendar Year from Herd Analytics.
+Quarter-wise and Bull-wise conception tables retained.
